@@ -1,10 +1,8 @@
-```
- ____                _   _            _   _              ___  ____  
-|  _ \ ___  __ _  ___| |_(_)_   ____ _| |_(_) ___  _ __  / _ \/ ___| 
-| |_) / _ \/ _` |/ __| __| \ \ / / _` | __| |/ _ \| '_ \| | | \___ \ 
-|  _ <  __/ (_| | (__| |_| |\ V / (_| | |_| | (_) | | | | |_| |___) |
-|_| \_\___|\__,_|\___|\__|_| \_/ \__,_|\__|_|\___/|_| |_|\___/|____/ 
-```
+<p align="center">
+  <img src="demoimage.png" alt="ReactivationOS Demo" width="100%">
+</p>
+
+# ReactivationOS
 
 **Turn your dormant LinkedIn connections into live conversations.**
 
@@ -124,19 +122,19 @@ The system walks you through everything from there. It'll ask about your busines
 NETWORK SCAN COMPLETE
 =====================
 
-Total Connections: 2,120
+Total Connections: 1,847
 
 DORMANCY BREAKDOWN:
-  Hot            61  [==                              ]   3%
-  Warm        1,172  [====================            ]  55%
-  Cooling Off   184  [===                             ]   9%
-  Faded         169  [===                             ]   8%
-  Ghost Town    534  [=========                       ]  25%
+  Hot            43  [==                              ]   2%
+  Warm          985  [===================             ]  53%
+  Cooling Off   156  [===                             ]   8%
+  Faded         201  [====                            ]  11%
+  Ghost Town    462  [========                        ]  25%
 
 TOP REACTIVATION TARGETS:
-  1. Sam R. - Euromonitor - Wrote you a recommendation
-  2. Ella B. - SiteWizard - Endorsed your skills
-  3. Vadym H. - Video Igniter - Endorsed you for RFP Generation
+  1. Jamie T. - Acme Corp - Wrote you a recommendation
+  2. Priya K. - NovaTech - Endorsed your skills
+  3. Marcus L. - BrightPath - Had conversations, gone quiet
 ```
 
 ---
