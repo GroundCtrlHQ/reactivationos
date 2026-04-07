@@ -1,0 +1,13 @@
+# LinkedIn data exports (private)
+*.zip
+*LinkedInDataExport*
+
+# Processed data (contains personal info)
+data/
+
+# Local Claude settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# OS
+.DS_Store

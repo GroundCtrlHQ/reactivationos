@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat <<'WELCOME'\n\n ____                _   _            _   _              ___  ____  \n|  _ \\ ___  __ _  ___| |_(_)_   ____ _| |_(_) ___  _ __  / _ \\/ ___| \n| |_) / _ \\/ _` |/ __| __| \\ \\ / / _` | __| |/ _ \\| '_ \\| | | \\___ \\ \n|  _ <  __/ (_| | (__| |_| |\\ V / (_| | |_| | (_) | | | | |_| |___) |\n|_| \\_\\___|\\__,_|\\___|\\__|_| \\_/ \\__,_|\\__|_|\\___/|_| |_|\\___/|____/ \n\n  Turn your dormant LinkedIn connections into live conversations.\n  Type /start for the full menu.\n\nWELCOME"
+          }
+        ]
+      }
+    ]
+  }
+}
